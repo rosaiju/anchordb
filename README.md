@@ -116,8 +116,6 @@ segments deleted. Details: [docs/architecture.md](docs/architecture.md).
 |---|---|
 | [docs/architecture.md](docs/architecture.md) | the specification: API, file formats, protocols, invariants, tradeoffs |
 | [docs/correctness.md](docs/correctness.md) | guarantees, failure assumptions, and the tests that support each one |
-| [docs/learning-guide.md](docs/learning-guide.md) | indexing, transactions, logging, checkpoints, recovery, explained through this code |
-| [docs/interview-guide.md](docs/interview-guide.md) | 30-second and 2-minute explanations, likely questions with code references |
 | [BENCHMARKS.md](BENCHMARKS.md) | measured results, hardware, and reproduction commands |
 | [STATUS.md](STATUS.md) | what is done, what is not, verification performed, next steps |
 
