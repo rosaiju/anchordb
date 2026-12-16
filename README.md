@@ -114,6 +114,7 @@ segments deleted. Details: [docs/architecture.md](docs/architecture.md).
 
 | Document | Contents |
 |---|---|
+| [docs/README.md](docs/README.md) | index of the documents in `docs/` |
 | [docs/architecture.md](docs/architecture.md) | the specification: API, file formats, protocols, invariants, tradeoffs |
 | [docs/correctness.md](docs/correctness.md) | guarantees, failure assumptions, and the tests that support each one |
 | [BENCHMARKS.md](BENCHMARKS.md) | measured results, hardware, and reproduction commands |

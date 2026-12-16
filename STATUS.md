@@ -18,7 +18,7 @@ AnchorDB is an educational engine, not production software.
   - Benchmarks (BENCHMARKS.md).
   - CLI.
   - Demo scripts (bash + PowerShell).
-  - Docs: README, architecture, correctness.
+  - Docs: README, architecture, correctness, [documentation index](docs/README.md).
 - **Repository:** public `github.com/rosaiju/anchordb` (since 2026-10-01), default branch `main`. The commit-and-push workflow is in `CLAUDE.md`.
 
 ## Bugs found by independent verification
